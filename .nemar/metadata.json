@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG_comprehensive_HFA_model_part2",
-  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep from patients undergoing invasive monitoring. It is part 2 of a comprehensive high-frequency activity (HFA) model study and supports analysis of sleep-related intracranial neural activity.",
+  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep from patients undergoing clinical monitoring. It supports the development and evaluation of a comprehensive high-frequency activity (HFA) model, as reported in Hatano et al. Data are organized in BIDS format with channel tables aligned to the data file headers.",
   "methods_description": "Intracranial EEG data were recorded during non-REM sleep using implanted electrodes. Recordings were conducted at multiple clinical sites including Wayne State University, Tohoku University, and the National Center of Neurology and Psychiatry.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -28,9 +28,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "iEEG"
     },
     {
       "term": "non-REM sleep"
@@ -42,6 +40,11 @@
       "term": "Sleep",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     }
   ],
   "related_identifiers": [
@@ -112,8 +115,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "0f45f8ac7fc153e4a7c70e86b4de4d6b1700d969b9a6fd95aa639ba2c2ade1d8"
+  "source_hash": "6411dc4bb8f78102f46a9f6d95866574468ba4892a5b801e3bf3768a0b86634d"
 }
